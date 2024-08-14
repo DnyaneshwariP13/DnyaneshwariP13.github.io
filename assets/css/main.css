@@ -698,10 +698,14 @@ input, select, textarea {
 			display: block;
 			margin: 2.5rem 0;
 			width: 100%;
+			max-width: 100%; /* Ensures the image does not exceed the container's width */
+			max-height: 100%; /* Ensures the image does not exceed the container's height */
 		}
 
 			.image.main img {
 				width: 100%;
+				height: auto; /* Maintains the aspect ratio */
+				object-fit: contain; /* Ensures the image fits within the container without cropping */
 			}
 
 		@media screen and (max-width: 736px) {
