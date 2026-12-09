@@ -1,458 +1,577 @@
-<!DOCTYPE HTML>
-<!--
-	Dimension by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Dimension by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dnyaneshwari Pawale — AI Engineer &amp; Agentic Systems Architect</title>
+  <meta name="description"
+    content="Interactive portfolio of Dnyaneshwari Prasad Pawale — AI Engineer specializing in LangGraph Multi-Agent Systems, Multilingual Speech AI, Self-Healing Data Pipelines, and Digital Twins." />
 
-				<!-- Header -->
-					<header id="header">
-						<div class="logo">
-							<span class="icon fa-gem"></span>
-						</div>
-						<div class="content">
-							<div class="inner">
-								<h1>Dnyaneshwari Prasad Pawale</h1>
-								<h3>Computer Science Student</h3>
-								
-								<p>I recently completed my Master’s in Computer Science from the New York Institute of Technology. With a strong foundation in software design and development, my passion lies in the cutting-edge realms of artificial intelligence, machine learning, computer vision, and natural language processing. I am eager to leverage my skills and knowledge to create innovative solutions and contribute to the advancement of technology in these dynamic fields.</p>
-							</div>
-						</div>
-						<nav>
-							<ul>
-								<li><a href="#intro">Intro</a></li>
-								<li><a href="#project">Projects</a></li>
-								<li><a href="#skills">Skills</a></li>
-	
-								<li><a href="#resume">Resume</a></li>
-								<li><a href="#contact">Contact</a></li>
-								<!--<li><a href="#elements">Elements</a></li>-->
-							</ul>
-						</nav>
-					</header>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet" />
 
-				<!-- Main -->
-					<div id="main">
+  <link rel="stylesheet" href="assets/css/fontawesome-all.min.css" />
+  <link rel="stylesheet" href="css/portfolio.css" />
+</head>
 
-						<!-- Intro -->
-							<article id="intro">
-								<h2 class="major">Intro</h2>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <canvas id="neuralCanvas" aria-hidden="true"></canvas>
 
-								<span class="image main"><img src="images/dnya.png" style="width: 200px; height: 200px; border-radius: 50%;" class="center" alt=""/></span>
-								
-								<p>Hello! I'm Dnyaneshwari Prasad Pawale, a passionate and dedicated Computer Science student deeply committed to advancing technology through innovative solutions. I recently completed my Master of Science in Computer Science from the New York Institute of Technology, graduating with a GPA of 3.71. Prior to that, I earned my Bachelor of Engineering in Computer Science from Savitribai Phule Pune University, achieving a CGPA of 9.81. Throughout my academic journey, my profound interest in software design, development, artificial intelligence, machine learning, computer vision, and natural language processing has been the driving force behind my academic achievements and professional aspirations.</p>
-								<P>I am keen to secure a position that aligns with my computer science background or allows me to delve deeply into AI and machine learning. The advancement of generative AI is particularly fascinating to me, and I am eager to explore its potential in shaping the future of technology. I prioritize staying abreast of the latest innovations and am confident in my ability to leverage these advancements effectively.</P>
-								<p>For collaborations, discussions, or inquiries, please feel free to reach out to me. You can explore more about my projects and connect with me on GitHub and LinkedIn. I am excited about the opportunity to contribute to transformative technological advancements and look forward to connecting with like-minded professionals who share my passion for innovation and excellence.</p>
-							</article>
+  <!-- Minimal Studio Chrome (Mridul-inspired top bar + nav) -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" aria-label="Dnyaneshwari Prasad Pawale Home" title="Always learning & building ⚡">
+        <span class="brand-monogram">DP</span>
+      </a>
 
-						<!-- Project -->
-							<article id="project">
-								<h2 class="major">Projects</h2>
-								<h4 class="major">Network Intrusion Detection using Autoencoders</h4>
-								<span class="image main"><img src="images/nids.jpg" alt="" /></span>
-								<p>In today's digital age, network security is paramount. This project focuses on using advanced machine learning techniques to enhance network intrusion detection systems (NIDS). </p>
-								<p>This project demonstrates the effectiveness of autoencoders in network intrusion detection. By learning the patterns of normal network traffic, the autoencoder can identify deviations that signify potential intrusions, thereby enhancing cybersecurity measures.</p>
-								<p>View this project on GitHub : <a href="https://github.com/DnyaneshwariP13/Network-intrusion-Detection-using-Autoencoders">Network-intrusion-Detection-using-Autoencoders</a></p>
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <span class="nav-glide-pill" id="navGlidePill" aria-hidden="true"></span>
+        <a href="#about" class="nav-link" data-section="about">
+          <i class="fas fa-user-astronaut nav-ico"></i><span>About</span>
+        </a>
+        <a href="#workflows" class="nav-link" data-section="workflows">
+          <i class="fas fa-flask nav-ico"></i><span>Playground</span>
+        </a>
+        <a href="#projects" class="nav-link" data-section="projects">
+          <i class="fas fa-layer-group nav-ico"></i><span>Projects</span>
+        </a>
+        <a href="#experience" class="nav-link" data-section="experience">
+          <i class="fas fa-briefcase nav-ico"></i><span>Experience</span>
+        </a>
+        <a href="#stack" class="nav-link" data-section="stack">
+          <i class="fas fa-code nav-ico"></i><span>Skills</span>
+        </a>
+        <a href="Dnyaneshwari_Prasad_Pawale_Resume.pdf" target="_blank" rel="noopener" class="nav-link">
+          <i class="fas fa-file-pdf nav-ico"></i><span>Resume ↗</span>
+        </a>
+      </nav>
 
-								<h4 class="major">Flight Fare Predition and Analytics</h4>
-								<span class="image main"><img src="images/fight.jpg" alt="" /></span>								
-								<p>This project focuses on predicting flight fares using a comprehensive dataset from Kaggle. The process involves extensive data preprocessing, feature engineering, and the application of multiple machine learning algorithms to achieve accurate fare predictions. The project demonstrates a solid understanding of data analysis, feature engineering, and machine learning model development. The final model, an XGBoost Regressor, achieved an impressive R2 score of 0.8605, showcasing its ability to make accurate flight fare predictions. This project not only highlights technical proficiency in data science and machine learning but also provides valuable insights into the factors influencing flight ticket pricing.</p>
-								<p>View this project on GitHub : <a href="https://github.com/DnyaneshwariP13/FLIGHT-FARE-PREDITION-AND-ANALYTICS">Flight-Fare-Predition-and-Analytics</a></p>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle Light/Dark">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <div class="lets-talk-wrap">
+          <button class="btn btn-sm btn-lime" id="letsTalkBtn" aria-expanded="false">
+            <i class="far fa-comment-dots"></i> <span>Let’s talk</span>
+          </button>
+          <!-- Mridul-style Compact Contact Popover -->
+          <div class="talk-popover" id="talkPopover" aria-hidden="true">
+            <span class="mono-micro">CONTACT / DIRECT</span>
+            <h4>Let’s get things moving.</h4>
+            <a href="mailto:dppawale13@gmail.com" class="btn btn-lime btn-block">
+              <span>Email me</span> <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+            <div class="popover-copy-row">
+              <span>dppawale13@gmail.com</span>
+              <button type="button" class="copy-btn" data-copy="dppawale13@gmail.com" aria-label="Copy email">
+                <i class="far fa-copy"></i>
+              </button>
+            </div>
+            <div class="popover-links">
+              <a href="https://www.linkedin.com/in/dnyaneshwari-pawale2498/" target="_blank" rel="noopener">LinkedIn
+                ↗</a>
+              <a href="https://github.com/DnyaneshwariP13" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="Dnyaneshwari_Prasad_Pawale_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+            </div>
+          </div>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-								<h4 class="major">Exploratory Data Analysis on Tweet Data</h4>
-								<span class="image main"><img src="images/tweet.jpg" alt="" /></span>
-								<p>This comprehensive project involves analyzing a dataset of 10,000 tweets from January 2020. The analysis encompasses various aspects of the tweets, such as the sources used to post them, the number of replied and quoted tweets, user statistics, sentiment analysis, word cloud generation, and more. Additionally, the project includes sentiment analysis to segregate COVID-19 related tweets from non-COVID-19 tweets, providing insights into public sentiment during the early stages of the pandemic.</p>
-								<p>The findings can be used to understand trends and patterns in Twitter usage during January 2020, particularly in relation to the early stages of the COVID-19 pandemic. The project demonstrates proficiency in data analysis, sentiment analysis, and data visualization using Python.</p>
-								<p>View this project on GitHub : <a href="https://github.com/DnyaneshwariP13/EDA-on-Tweet-Data">EDA-on-Tweet-Data</a></p>
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-content">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#workflows" class="mobile-link">Playground</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#stack" class="mobile-link">Skills</a>
+      <a href="Dnyaneshwari_Prasad_Pawale_Resume.pdf" target="_blank" rel="noopener" class="mobile-link">Resume ↗</a>
+      <a href="#connect" class="mobile-link">Let’s talk</a>
+    </div>
+  </div>
 
-								<!--<h4 class="major">Facial Key Ponits and Expression Detection using RESNET</h4>
-								<span class="image main"><img src="images/pic02.jpg" alt="" /></span>
-								<p>Adipiscing magna sed dolor elit. Praesent eleifend dignissim arcu, at eleifend sapien imperdiet ac. Aliquam erat volutpat. Praesent urna nisi, fringila lorem et vehicula lacinia quam. Integer sollicitudin mauris nec lorem luctus ultrices.</p>
-								<p>Nullam et orci eu lorem consequat tincidunt vivamus et sagittis libero. Mauris aliquet magna magna sed nunc rhoncus pharetra. Pellentesque condimentum sem. In efficitur ligula tate urna. Maecenas laoreet massa vel lacinia pellen</p>
-							-->
-								
-								<h4 class="major">Stock price prediction using GAN </h4>
-								<span class="image main"><img src="images/stockprice.jpg" alt="" /></span>
-								<p>This project aims to predict stock prices by combining historical stock data with sentiment analysis from Twitter. By leveraging Generative Adversarial Networks (GANs) and advanced sentiment analysis techniques, the model strives to deliver accurate predictions of stock price movements.</p>
-								<p> By integrating sentiment analysis with traditional stock data, the model offers valuable insights into stock market behavior, benefiting investors and financial analysts alike.This project highlights the potential of combining deep learning techniques with sentiment analysis for stock price prediction, showcasing an innovative approach to understanding and forecasting stock market trends.</p>
-								<p>View this project on GitHub : <a href="https://github.com/DnyaneshwariP13/Stock-Price-Prediction-Using-GANs-with-Sentiment-Analysis">Stock-Price-Prediction-Using-GANs-with-Sentiment-Analysis</a></p>
-								
-								
-								<h4 class="major">Best Deal Finder Application </h4>
-								<span class="image main"><img src="images/bestdeal.png" alt="" /></span>
-				
-								<p>Our website aims to provide users with the best deals available on the internet by comparing the prices of various products. By linking users to multiple websites and conducting real-time price searches, we ensure that product pricing is always current, delivering incredible and reliable offers. Our commitment is to offer the highest quality at the most competitive prices, making it easy and thrilling for users to find fantastic deals on products they love. Everyone wants to shop more wisely and spend less, and our platform facilitates this by offering the best prices on top products.</p>
-								<p>Key features of our platform include:
+  <main>
+    <!-- =====================================================================
+         HERO: Figma Neural AI Identity + Mridul 3D Selected-Work Display Deck
+         ===================================================================== -->
+    <section id="hero" class="hero section">
+      <div class="container hero-center reveal">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>AI ENGINEER @ AI INDIA INNOVATIONS · MSCS NYIT</span>
+        </div>
 
-									<br>Search it up: Discover the best products and prices by exploring offers. You can find new items you’ll adore while searching for things you need.
-									<br>Savings: Combine discounted prices with credit card discounts, points, and coupons you have. The bottom line is to always shop around for the best deals on the best goods.</p>
-								<p>View this project on Bitbucket : <a href="https://bitbucket.org/software-engineering-web-app/workspace/projects/BDF">Best-Deal-Finder-App</a></p>
-							
-								<h4 class="major">Tour planning using Kruskal's Algorithm </h4>
-								<span class="image main"><img src="images/algo.png" alt="" /></span>
-								<p>Aim of the project is to visualize UNESCO World Heritage Sites within a specified country and compute a Minimum Spanning Tree (MST) to determine the optimal travel route to visit all these sites. The MST is calculated using Kruskal's algorithm, ensuring minimal travel distance between the sites.</p>
-								<p>This project effectively demonstrates the use of data processing, algorithm implementation, and visualization techniques to analyze and optimize travel routes for UNESCO World Heritage Sites within a specified country. The approach ensures minimal travel distance, making it a valuable tool for travelers and researchers alike.</p>
-								<p> View this project on GitHub : <a href="https://github.com/DnyaneshwariP13/Tour-Planner-using-Kruskal-s-Algorithm">Tour-Planner-using-Kruskal-s-Algorithm</a></p>
-							
-								<h4 class="major">Car Customization Application using Augmented Reality</h4>
-								<span class="image main"><img src="images/car_ar.png" alt="" /></span>
-								<p>The Car Customization Application is an advanced AR tool designed to enhance car customization using ARFoundation in Unity. Leveraging the ARCore XR Plugin for Android, it offers a rich set of AR functionalities. The application uses the device's camera to provide a live feed, acting as the AR camera. It performs plane detection to create GameObjects for each detected plane, allowing markerless placement of virtual car parts or accessories. Users can place, scale, and rotate virtual objects in the real environment. The rendering component combines the live camera feed with virtual objects, providing a realistic preview of the customized car. This application showcases advanced AR capabilities, enabling users to visualize and interact with car customizations in their real environment, highlighting expertise in AR development and practical applications of AR technology to enhance user engagement and satisfaction.</p>
-								<p> View this project on GitHub : <a href="https://github.com/DnyaneshwariP13/Car-Customization-Application-using-Augmented-Reality/tree/main">Car-Customization-Application-using-Augmented-Reality</a></p>
-								
-								<!--<h4 class="major">Credit Card Fraud Detection and Prevention</h4>
-								<span class="image main"><img src="images/card.jpg" alt="" /></span>
-								<p>Adipiscing magna sed dolor elit. Praesent eleifend dignissim arcu, at eleifend sapien imperdiet ac. Aliquam erat volutpat. Praesent urna nisi, fringila lorem et vehicula lacinia quam. Integer sollicitudin mauris nec lorem luctus ultrices.</p>
-								<p>Nullam et orci eu lorem consequat tincidunt vivamus et sagittis libero. Mauris aliquet magna magna sed nunc rhoncus pharetra. Pellentesque condimentum sem. In efficitur ligula tate urna. Maecenas laoreet massa vel lacinia pellen</p>
-							-->
+        <h1 class="hero-name">DNYANESHWARI PRASAD PAWALE<span class="lime-dot">.</span></h1>
+        <p class="hero-lead">Engineering Autonomous AI, Multilingual Speech &amp; Self-Healing Data Systems</p>
 
-							<h4 class="major">Food Bank Management System</h4>
-							<span class="image main"><img src="images/foodbank.png" alt="" /></span>
-							<p> View this project on GitHub : <a href="https://github.com/DnyaneshwariP13/Food-Bank-Management-System">Food-Bank-Management-System</a></p>
-							
-							</article>
+        <!-- 3 Glowing Specialty Badges (from Figma reference) -->
+        <div class="hero-triad" aria-label="Core Specialties">
+          <div class="triad-item" title="Agentic AI & LangGraph">
+            <div class="triad-icon"><i class="fas fa-brain"></i></div>
+            <span>Agentic AI</span>
+          </div>
+          <div class="triad-item" title="Generative AI & LLMs">
+            <div class="triad-icon"><i class="fas fa-magic"></i></div>
+            <span>GenAI</span>
+          </div>
+          <div class="triad-item" title="Self-Healing Data & ML">
+            <div class="triad-icon"><i class="fas fa-bolt"></i></div>
+            <span>Data &amp; ML</span>
+          </div>
+        </div>
 
-						<!-- Skills -->
-							<article id="skills">
-								<h2 class="major">Skills</h2>
-								<h4 class="major">Languages</h4>
-								<p>Python, C++, C, HTML, CSS, MySQL, R  </p>
+        <div class="specialty-strip">
+          <span>AI Engineering</span>
+          <span class="sep">•</span>
+          <span>Data Engineering</span>
+          <span class="sep">•</span>
+          <span>Data Analytics</span>
+          <span class="sep">•</span>
+          <span>ML Engineering</span>
+        </div>
 
-								<h4 class="major">Machine Learning, Artificial Intelligence</h4>
-								<p> With a fervent passion for AI and ML, I am dedicated to continuously honing my skills through hands-on projects and practical applications. From developing robust fraud detection systems to crafting immersive AR experiences, I am eager to delve deeper into cutting-edge technologies, driven by a strong desire to innovate and solve real-world challenges using advanced machine learning techniques. </p>
+        <div class="hero-ctas">
+          <a href="#workflows" class="btn btn-lime">
+            <span>Simulate AI Workflows</span> <i class="fas fa-play"></i>
+          </a>
+          <a href="Dnyaneshwari_Prasad_Pawale_Resume.pdf" target="_blank" rel="noopener" class="btn btn-glass">
+            <i class="fas fa-file-pdf"></i> <span>Download CV</span>
+          </a>
+        </div>
+      </div>
 
-								<h4 class="major">Software Development</h4>
-								<p>As a fresher in software development, I bring a foundation in programming languages like Python, Java, and C++, coupled with a solid grasp of fundamental concepts in object-oriented programming, data structures, and database management. I am enthusiastic about applying my knowledge to create efficient and scalable solutions, eager to learn and adapt to new technologies while contributing effectively to innovative projects and team goals.  </p>
+      <!-- Mridul-inspired Interactive 3D Display Box & Elevating Deck -->
+      <div class="container deck-stage reveal">
+        <div class="deck-header">
+          <span class="mono-micro">DNYANESHWARI PRASAD PAWALE / SELECTED WORK</span>
+          <div class="deck-controls">
+            <span class="mono-micro" id="deckHoverLabel">HOVER A CARD TO ELEVATE · CLICK FOR ARCHITECTURE</span>
+            <button type="button" class="btn btn-sm btn-glass" id="toggleBoxLidBtn"
+              title="Open or close the 3D display box">
+              <i class="fas fa-box-open"></i> <span>Close Box</span>
+            </button>
+          </div>
+        </div>
 
-								<h4 class="major">Development</h4>
-								<p> Linux, Windows, Virtual Machines, Docker, Anaconda, Numpy, MatPlotLib, Pandas, Keras, PyTorch, Tensorflow, GPT, Generative AI Tools  </p>
+        <div class="box-stage">
+          <div class="iso-box" id="isoBox">
+            <div class="iso-box-lid" aria-hidden="true">
+              <span class="mono-micro">SELECTED SYSTEMS ARCHIVE · 01–06</span>
+            </div>
+            <div class="iso-box-back" aria-hidden="true"></div>
+            <div class="work-deck" id="workDeck">
+              <!-- Populated dynamically by JS with 6 elevating 3D cards -->
+            </div>
+            <div class="iso-box-front" aria-hidden="true">
+              <span class="box-front-label">DNYANESHWARI PAWALE · AI / DATA / ML</span>
+            </div>
+          </div>
+          <div class="deck-floor" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
 
-								<h4 class="major">Project Management</h4>
-								<p> Git, GitHub, Jupyter Notebooks, Presentation Skills, Team Leadership/Management </p>
+    <!-- =====================================================================
+         001 / ABOUT ME: Figma 2-Column Circular Orbital Portrait + Quote Box
+         ===================================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="swiss-label reveal">ABOUT ME</div>
 
-								<h4 class="major">Related Courses</h4>
-								<p> Data Structures and Algorithms, Artificial Intelligence, Machine Learning, Computer Organization and Architecture, Operating Systems and security, Software Engineering, Data Mining, Big Data Analytics, Theory of Computations, Programming Languages, Database Management Systems </p>
+        <div class="about-grid">
+          <div class="about-visual-col reveal">
+            <div class="about-portrait-wrap">
+              <div class="orbital-ring ring-outer"></div>
+              <div class="orbital-ring ring-inner"></div>
+              <div class="portrait-circle">
+                <img src="images/dnyapic.png" alt="Dnyaneshwari Prasad Pawale" />
+              </div>
+            </div>
 
+            <blockquote class="quote-callout">
+              “The capacity to learn is a gift; the ability to learn is a skill; the willingness to learn is a choice.”
+              <cite>— Brian Herbert</cite>
+            </blockquote>
+          </div>
 
-								<h4 class="major">Interests</h4>
-								<p> Data Science, Data Analytics, Cyber-Security, Generative AI, Blockchain, Augmented Reality, Virtual Reality</p>
+          <div class="about-content reveal">
+            <h2 class="section-title">Perpetually curious. <span class="lime-text">Unfazed by pressure.</span></h2>
+            <p class="about-lead">
+              I’m an <strong>AI Engineer</strong> (M.S. CS @ <strong>NYIT</strong> · B.E. @ <strong>SPPU</strong>). Tech moves fast, so I live by one rule:
+              stay in perpetual beta — <em>learn continuously, unlearn fearlessly, and upgrade constantly.</em>
+            </p>
 
+            <div class="about-pillars">
+              <div class="pillar-card">
+                <span class="pillar-k"><i class="fas fa-bolt"></i> THE EXECUTION</span>
+                <p>
+                  High-pressure environments and unfamiliar domains sharpen my focus. Wearing one hat or five, I pair first-principles research
+                  with full end-to-end ownership to take ideas from zero to production.
+                </p>
+              </div>
+              <div class="pillar-card">
+                <span class="pillar-k"><i class="fas fa-moon"></i> THE HUMAN SIDE</span>
+                <p>
+                  Away from the terminal, I trade neural networks for night skies — stargazing as an <strong>amateur astronomer</strong>,
+                  <strong>painting</strong>, binge-watching gripping <strong>series</strong>, and <strong>exploring new corners of the map</strong>.
+                </p>
+              </div>
+            </div>
 
-								
-								
-							</article>
+            <div class="micro-badges">
+              <span class="micro-badge"><i class="fas fa-sync-alt"></i> Learn · Unlearn · Upgrade</span>
+              <span class="micro-badge"><i class="fas fa-bolt"></i> Full-Ownership Builder</span>
+              <span class="micro-badge"><i class="fas fa-moon"></i> Amateur Astronomer</span>
+              <span class="micro-badge"><i class="fas fa-palette"></i> Painter &amp; Traveler</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-						<!-- Resume -->
-						<article id="resume">
-							<h2 class="major">Resume</h2>
-							<embed src="DnyaPrasad2.pdf" width="780px" height="1000px" />
-							</article>
+    <!-- =====================================================================
+         002 / INTERACTIVE ANIMATED WORKFLOW LAB
+         ===================================================================== -->
+    <section id="workflows" class="section">
+      <div class="container">
+        <div class="swiss-label reveal">INTERACTIVE WORKFLOW LAB</div>
+        <div class="section-head-row reveal">
+          <div>
+            <h2 class="section-title">Live <span class="gradient-text">Architecture</span> Simulator</h2>
+            <p class="section-desc">Switch between production architectures and trigger a live signal trace to inspect
+              each node.</p>
+          </div>
+        </div>
 
-						<!-- Contact -->
-							<article id="contact">
-								<h2 class="major">Contact</h2>
-								<form method="post" action="https://formspree.io/f/mwpeedwg">
-									<div class="fields">
-										<div class="field half">
-											<label for="name">Name</label>
-											<input type="text" name="name" id="name" />
-										</div>
-										<div class="field half">
-											<label for="email">Email</label>
-											<input type="text" name="email" id="email" />
-										</div>
-										<div class="field">
-											<label for="message">Message</label>
-											<textarea name="message" id="message" rows="4"></textarea>
-										</div>
-									</div>
-									<ul class="actions">
-										<li><input type="submit" value="Send Message" class="primary" /></li>
-										<li><input type="reset" value="Reset" /></li>
-									</ul>
-								</form>
-								<ul class="icons">
-				
-						
-									<li><a href="https://github.com/DnyaneshwariP13" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-									<li><a href="https://www.linkedin.com/in/dnyaneshwari-pawale2498/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-									<li><a href="https://www.facebook.com/people/Dnyaneshwari-Pawale/pfbid0bnA8Q5GN7XN7WMiZvxxAGgAQbWMi2RiKk3xk25EE37deER7c6G7BVAAqMtUBZmZJl/?mibextid=LQQJ4d" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-									<li><a href="https://www.instagram.com/dnya_13/" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+        <div class="workflow-shell reveal">
+          <div class="workflow-tabs" role="tablist">
+            <button class="wf-tab active" data-workflow="data-agent" role="tab" aria-selected="true">
+              <i class="fas fa-project-diagram"></i> AI Data Agent (LangGraph)
+            </button>
+            <button class="wf-tab" data-workflow="speech-ai" role="tab" aria-selected="false">
+              <i class="fas fa-wave-square"></i> Clinical Speech Pre-Screener
+            </button>
+            <button class="wf-tab" data-workflow="self-healing" role="tab" aria-selected="false">
+              <i class="fas fa-heartbeat"></i> Self-Healing Airflow + LLaMA
+            </button>
+          </div>
 
-								</ul>
-							</article>
+          <div class="workflow-workspace">
+            <div class="workflow-canvas-wrap">
+              <div class="workflow-toolbar">
+                <div>
+                  <span class="wf-badge" id="wfBadge">LANGGRAPH</span>
+                  <h3 id="wfTitle">AI Data Agent: NL-to-SQL &amp; ReAct ETL</h3>
+                </div>
+                <button class="btn btn-lime btn-sm" id="runWorkflowBtn">
+                  <i class="fas fa-play"></i> <span>Simulate Pipeline</span>
+                </button>
+              </div>
 
-						<!-- Elements -->
-							<article id="elements">
-								<h2 class="major">Elements</h2>
+              <div class="workflow-diagram" id="workflowDiagram"></div>
 
-								<section>
-									<h3 class="major">Text</h3>
-									<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this is <em>emphasized</em>.
-									This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-									This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>. Finally, <a href="#">this is a link</a>.</p>
-									<hr />
-									<h2>Heading Level 2</h2>
-									<h3>Heading Level 3</h3>
-									<h4>Heading Level 4</h4>
-									<h5>Heading Level 5</h5>
-									<h6>Heading Level 6</h6>
-									<hr />
-									<h4>Blockquote</h4>
-									<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis in faucibus lorem ipsum dolor sit amet nullam adipiscing eu felis.</blockquote>
-									<h4>Preformatted</h4>
-									<pre><code>i = 0;
+              <div class="workflow-legend">
+                <span><i class="dot dot-idle"></i> Idle</span>
+                <span><i class="dot dot-active"></i> Processing</span>
+                <span><i class="dot dot-done"></i> Verified</span>
+                <span class="legend-hint">Click any node to inspect specs</span>
+              </div>
+            </div>
 
-while (!deck.isInOrder()) {
-    print 'Iteration ' + i;
-    deck.shuffle();
-    i++;
-}
+            <div class="workflow-inspector">
+              <div class="inspector-card">
+                <div class="inspector-header">
+                  <span class="mono-micro">NODE INSPECTOR</span>
+                  <span class="node-status-pill" id="nodeStatusPill">READY</span>
+                </div>
+                <h4 id="inspectorNodeTitle">Select or Simulate a Node</h4>
+                <p id="inspectorNodeDesc"></p>
+                <div class="inspector-tags" id="inspectorTags"></div>
+              </div>
 
-print 'It took ' + i + ' iterations to sort the deck.';</code></pre>
-								</section>
+              <div class="terminal-card">
+                <div class="terminal-bar">
+                  <div class="term-dots"><span></span><span></span><span></span></div>
+                  <span class="term-title">execution_trace.log</span>
+                </div>
+                <div class="terminal-body" id="workflowTerminal"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-								<section>
-									<h3 class="major">Lists</h3>
+    <!-- =====================================================================
+         003 / FEATURED PROJECTS (GitHub + Work Gitea)
+         ===================================================================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="swiss-label reveal">FEATURED PROJECTS</div>
+        <div class="section-head-row reveal">
+          <div>
+            <h2 class="section-title">Featured <span class="gradient-text">AI, Data &amp; ML</span> Systems</h2>
+            <p class="section-desc">Curated flagship builds across AI Engineering, Data Engineering, Data Analytics, and
+              ML Engineering.</p>
+          </div>
+          <div class="filter-pills" id="projectFilters">
+            <button class="filter-pill active" data-filter="flagship">Flagship (6)</button>
+            <button class="filter-pill" data-filter="ai-eng">AI Engineering</button>
+            <button class="filter-pill" data-filter="data-eng">Data Engineering</button>
+            <button class="filter-pill" data-filter="analytics">Data Analytics</button>
+            <button class="filter-pill" data-filter="ml-eng">ML Engineering</button>
+          </div>
+        </div>
 
-									<h4>Unordered</h4>
-									<ul>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Sagittis adipiscing.</li>
-										<li>Felis enim feugiat.</li>
-									</ul>
+        <div class="projects-grid" id="projectsGrid"></div>
 
-									<h4>Alternate</h4>
-									<ul class="alt">
-										<li>Dolor pulvinar etiam.</li>
-										<li>Sagittis adipiscing.</li>
-										<li>Felis enim feugiat.</li>
-									</ul>
+        <div class="projects-explore-bar reveal"
+          style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px;">
+          <button type="button" class="btn btn-glass" id="toggleMoreProjectsBtn">
+            <i class="fas fa-plus-circle"></i> <span>Explore More Projects</span>
+          </button>
+          <a href="https://github.com/DnyaneshwariP13?tab=repositories" target="_blank" rel="noopener"
+            class="btn btn-lime">
+            <i class="fab fa-github"></i> <span>Explore All Repos on GitHub ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-									<h4>Ordered</h4>
-									<ol>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Etiam vel felis viverra.</li>
-										<li>Felis enim feugiat.</li>
-										<li>Dolor pulvinar etiam.</li>
-										<li>Etiam vel felis lorem.</li>
-										<li>Felis enim et feugiat.</li>
-									</ol>
-									<h4>Icons</h4>
-									<ul class="icons">
-										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="#" class="icon brands fa-github"><span class="label">Github</span></a></li>
-									</ul>
+    <!-- =====================================================================
+         004 / EXPERIENCE TIMELINE (Figma Alternating Center-Line)
+         ===================================================================== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="swiss-label reveal">EXPERIENCE TIMELINE</div>
+        <h2 class="section-title reveal">Career <span class="gradient-text">Trajectory</span></h2>
+        <p class="section-desc reveal" style="margin-bottom: 48px;">
+          From fraud-detection ML in Mumbai and graduate teaching in New York to financial AI in Boston and Speech AI in
+          Pune.
+        </p>
 
-									<h4>Actions</h4>
-									<ul class="actions">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-								</section>
+        <div class="center-timeline" id="experienceTimeline"></div>
+      </div>
+    </section>
 
-								<section>
-									<h3 class="major">Table</h3>
-									<h4>Default</h4>
-									<div class="table-wrapper">
-										<table>
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
+    <!-- =====================================================================
+         005 / TECH STACK (Figma 2x2 Animated Proficiency Bars) + EDUCATION
+         ===================================================================== -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="swiss-label reveal">TECH STACK &amp; CREDENTIALS</div>
+        <h2 class="section-title reveal">Technical <span class="gradient-text">Capabilities</span></h2>
 
-									<h4>Alternate</h4>
-									<div class="table-wrapper">
-										<table class="alt">
-											<thead>
-												<tr>
-													<th>Name</th>
-													<th>Description</th>
-													<th>Price</th>
-												</tr>
-											</thead>
-											<tbody>
-												<tr>
-													<td>Item One</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Two</td>
-													<td>Vis ac commodo adipiscing arcu aliquet.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Three</td>
-													<td> Morbi faucibus arcu accumsan lorem.</td>
-													<td>29.99</td>
-												</tr>
-												<tr>
-													<td>Item Four</td>
-													<td>Vitae integer tempus condimentum.</td>
-													<td>19.99</td>
-												</tr>
-												<tr>
-													<td>Item Five</td>
-													<td>Ante turpis integer aliquet porttitor.</td>
-													<td>29.99</td>
-												</tr>
-											</tbody>
-											<tfoot>
-												<tr>
-													<td colspan="2"></td>
-													<td>100.00</td>
-												</tr>
-											</tfoot>
-										</table>
-									</div>
-								</section>
+        <div class="stack-grid" id="stackGrid">
+          <!-- Populated dynamically with animated progress bars -->
+        </div>
 
-								<section>
-									<h3 class="major">Buttons</h3>
-									<ul class="actions">
-										<li><a href="#" class="button primary">Primary</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button">Default</a></li>
-										<li><a href="#" class="button small">Small</a></li>
-									</ul>
-									<ul class="actions">
-										<li><a href="#" class="button primary icon solid fa-download">Icon</a></li>
-										<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-									</ul>
-									<ul class="actions">
-										<li><span class="button primary disabled">Disabled</span></li>
-										<li><span class="button disabled">Disabled</span></li>
-									</ul>
-								</section>
+        <div class="edu-row reveal">
+          <div class="edu-card">
+            <span class="edu-tag">M.S. COMPUTER SCIENCE</span>
+            <h3>New York Institute of Technology</h3>
+            <p>Manhattan, NY · Sep 2022 – May 2024</p>
+            <span class="gpa-pill">GPA: 3.71 / 4.0</span>
+          </div>
+          <div class="edu-card">
+            <span class="edu-tag">B.E. COMPUTER ENGINEERING</span>
+            <h3>Savitribai Phule Pune University</h3>
+            <p>Pune, India · Aug 2018 – Jun 2022</p>
+            <span class="gpa-pill">GPA: 9.81 / 10</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-								<section>
-									<h3 class="major">Form</h3>
-									<form method="post" action="#">
-										<div class="fields">
-											<div class="field half">
-												<label for="demo-name">Name</label>
-												<input type="text" name="demo-name" id="demo-name" value="" placeholder="Jane Doe" />
-											</div>
-											<div class="field half">
-												<label for="demo-email">Email</label>
-												<input type="email" name="demo-email" id="demo-email" value="" placeholder="jane@untitled.tld" />
-											</div>
-											<div class="field">
-												<label for="demo-category">Category</label>
-												<select name="demo-category" id="demo-category">
-													<option value="">-</option>
-													<option value="1">Manufacturing</option>
-													<option value="1">Shipping</option>
-													<option value="1">Administration</option>
-													<option value="1">Human Resources</option>
-												</select>
-											</div>
-											<div class="field half">
-												<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-												<label for="demo-priority-low">Low</label>
-											</div>
-											<div class="field half">
-												<input type="radio" id="demo-priority-high" name="demo-priority">
-												<label for="demo-priority-high">High</label>
-											</div>
-											<div class="field half">
-												<input type="checkbox" id="demo-copy" name="demo-copy">
-												<label for="demo-copy">Email me a copy</label>
-											</div>
-											<div class="field half">
-												<input type="checkbox" id="demo-human" name="demo-human" checked>
-												<label for="demo-human">Not a robot</label>
-											</div>
-											<div class="field">
-												<label for="demo-message">Message</label>
-												<textarea name="demo-message" id="demo-message" placeholder="Enter your message" rows="6"></textarea>
-											</div>
-										</div>
-										<ul class="actions">
-											<li><input type="submit" value="Send Message" class="primary" /></li>
-											<li><input type="reset" value="Reset" /></li>
-										</ul>
-									</form>
-								</section>
+    <!-- =====================================================================
+         006 / LET'S CONNECT (Figma 2-Column Message + Stacked Cards)
+         ===================================================================== -->
+    <section id="connect" class="section">
+      <div class="container">
+        <div class="swiss-label reveal">LET’S CONNECT</div>
+        <div class="connect-grid reveal">
+          <form class="connect-form-card" id="contactForm">
+            <h3>Send a Message</h3>
+            <p class="form-sub">Have an AI engineering challenge, role, or collaboration in mind?</p>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="jane@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Your Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Let's build something intelligent..."
+                required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" id="contactSubmitBtn">
+              <i class="fas fa-rocket"></i> <span>Launch Message</span>
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite" style="margin:10px 0 0;font-size:0.84rem;color:var(--lime);display:none;"></p>
+          </form>
 
-							</article>
+          <div class="connect-right">
+            <div class="ai-ready-card">
+              <div class="ai-avatar"><i class="fas fa-robot"></i></div>
+              <div>
+                <strong>Ready to process your ideas into production AI.</strong>
+                <span>Available for AI Engineering, Agentic LLM &amp; Data Systems roles.</span>
+              </div>
+            </div>
 
-					</div>
+            <div class="connect-stack">
+              <div class="connect-item">
+                <div class="ci-icon cyan"><i class="fas fa-envelope"></i></div>
+                <div class="ci-info">
+                  <span class="ci-lbl">Email</span>
+                  <strong>dppawale13@gmail.com</strong>
+                </div>
+                <button type="button" class="copy-btn btn btn-sm btn-glass"
+                  data-copy="dppawale13@gmail.com">Copy</button>
+              </div>
 
-				<!-- Footer -->
-					<footer id="footer">
-						<p class="copyright">&copy; <a href="https://html5up.net">HTML5 UP</a>.</p>
-					</footer>
+              <div class="connect-item">
+                <div class="ci-icon lime"><i class="fas fa-phone"></i></div>
+                <div class="ci-info">
+                  <span class="ci-lbl">Phone</span>
+                  <strong>+91 8830578295</strong>
+                </div>
+                <button type="button" class="copy-btn btn btn-sm btn-glass" data-copy="+91 8830578295">Copy</button>
+              </div>
 
-			</div>
+              <a href="https://github.com/DnyaneshwariP13" target="_blank" rel="noopener"
+                class="connect-item link-item">
+                <div class="ci-icon purple"><i class="fab fa-github"></i></div>
+                <div class="ci-info">
+                  <span class="ci-lbl">GitHub</span>
+                  <strong>github.com/DnyaneshwariP13</strong>
+                </div>
+                <i class="fas fa-arrow-up-right-from-square ci-arrow"></i>
+              </a>
 
-		<!-- BG -->
-			<div id="bg"></div>
+              <a href="https://www.linkedin.com/in/dnyaneshwari-pawale2498/" target="_blank" rel="noopener"
+                class="connect-item link-item">
+                <div class="ci-icon blue"><i class="fab fa-linkedin-in"></i></div>
+                <div class="ci-info">
+                  <span class="ci-lbl">LinkedIn</span>
+                  <strong>linkedin.com/in/dnyaneshwari-pawale2498</strong>
+                </div>
+                <i class="fas fa-arrow-up-right-from-square ci-arrow"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="yearNow"></span> Dnyaneshwari Prasad Pawale.</span>
+      <a href="#hero" class="back-top">Back to top <i class="fas fa-arrow-up"></i></a>
+    </div>
+  </footer>
 
-	</body>
+  <!-- =====================================================================
+       MRIDUL-STYLE SWISS-GRID FULL-SCREEN RÉSUMÉ OVERLAY
+       ===================================================================== -->
+  <div class="resume-overlay" id="resumeOverlay" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Interactive Résumé">
+    <div class="resume-inner">
+      <div class="resume-topbar">
+        <button type="button" class="btn btn-sm btn-glass" id="closeResumeBtn">
+          <i class="fas fa-arrow-left"></i> Back to archive
+        </button>
+        <span class="mono-micro">RÉSUMÉ • 2026</span>
+        <a href="Dnyaneshwari_Prasad_Pawale_Resume.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-lime">
+          <i class="fas fa-download"></i> Download PDF
+        </a>
+      </div>
+
+      <div class="resume-hero-grid">
+        <div>
+          <h2 class="resume-name">Dnyaneshwari Prasad Pawale<span class="lime-dot">.</span></h2>
+          <p class="resume-bio">
+            Continuous learner who thrives under pressure, wears many hats, and delivers end-to-end AI, Speech AI, and
+            resilient data systems through thorough research and dedication.
+          </p>
+        </div>
+        <div class="resume-kv">
+          <div><span class="kv-k">FOCUS</span><strong>AI Engg · Data Engg · ML Engg · Analytics</strong></div>
+          <div><span class="kv-k">BASED IN</span><strong>Pune, India (NYIT MSCS)</strong></div>
+        </div>
+      </div>
+
+      <div class="resume-section-head">EXPERIENCE / 001</div>
+      <div class="resume-rows" id="resumeRows"></div>
+
+      <div class="resume-section-head">EDUCATION / 002</div>
+      <div class="resume-rows">
+        <div class="resume-row">
+          <span class="rr-num">01</span>
+          <div><strong>New York Institute of Technology</strong><span>M.S. in Computer Science · GPA 3.71/4.0</span>
+          </div>
+          <span class="rr-date">Sep 2022 – May 2024</span>
+        </div>
+        <div class="resume-row">
+          <span class="rr-num">02</span>
+          <div><strong>Savitribai Phule Pune University</strong><span>B.E. in Computer Engineering · GPA 9.81/10</span>
+          </div>
+          <span class="rr-date">Aug 2018 – Jun 2022</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal"><i class="fas fa-times"></i></button>
+      <div class="modal-header">
+        <span class="src-badge" id="modalSourceBadge"></span>
+        <span class="mono-micro" id="modalCategoryTag"></span>
+      </div>
+      <h2 id="modalTitle">Project Title</h2>
+      <p class="modal-lead" id="modalSummary"></p>
+      <div class="modal-grid">
+        <div class="modal-block">
+          <h4><i class="fas fa-crosshairs"></i> Problem &amp; Context</h4>
+          <p id="modalProblem"></p>
+        </div>
+        <div class="modal-block">
+          <h4><i class="fas fa-sitemap"></i> Architecture &amp; Execution</h4>
+          <p id="modalArchitecture"></p>
+        </div>
+      </div>
+      <div class="modal-impact">
+        <h4><i class="fas fa-chart-bar"></i> Key Outcomes</h4>
+        <ul id="modalHighlights"></ul>
+      </div>
+      <div class="modal-footer">
+        <div class="project-tech" id="modalTech"></div>
+        <a href="#" target="_blank" rel="noopener" class="btn btn-lime" id="modalRepoLink">
+          <i class="fas fa-external-link-alt"></i> <span>View Repository</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/portfolio.js"></script>
+</body>
+
 </html>
